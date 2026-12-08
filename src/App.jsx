@@ -380,10 +380,11 @@ function Contact() {
             <span><small>GITHUB</small><b>github.com/vphamhung</b></span>
             <ArrowUpRight size={16} />
           </a>
-          <div className="contact-link contact-link--placeholder">
+          <a className="contact-link" href="mailto:vuphamhung.008@gmail.com">
             <span className="contact-link-icon"><span className="at-sign">@</span></span>
-            <span><small>EMAIL</small><b>Email address to be added</b></span>
-          </div>
+            <span><small>EMAIL</small><b>vuphamhung.008@gmail.com</b></span>
+            <ArrowUpRight size={16} />
+          </a>
         </div>
       </Reveal>
       <div className="contact-orbit" aria-hidden="true"><Orbit size={240} strokeWidth={0.45} /><span /></div>
