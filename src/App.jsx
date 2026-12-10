@@ -163,11 +163,10 @@ function Hero() {
             </p>
             <div className="hero-actions">
               <a className="button button--primary" href="#projects">Explore my projects <ArrowRight size={16} /></a>
-              <button className="button button--secondary" type="button" disabled aria-describedby="cv-note">
+              <a className="button button--secondary" href="/CV_Vu_Pham_Hung.pdf" download="CV_Vu_Pham_Hung.pdf">
                 <ArrowDownToLine size={16} /> Download CV
-              </button>
+              </a>
             </div>
-            <p className="cv-note" id="cv-note">CV file to be added.</p>
             <div className="hero-social">
               <a href="https://github.com/vphamhung" target="_blank" rel="noreferrer"><Github size={17} /> github.com/vphamhung <ArrowUpRight size={14} /></a>
               <span className="social-divider" />
