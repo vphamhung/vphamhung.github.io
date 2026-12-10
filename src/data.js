@@ -55,6 +55,16 @@ export const projects = [
   },
   {
     number: "03",
+    name: "TVC V1 — Rocket Attitude Visualization",
+    category: "Aerospace · Sensor visualization",
+    description:
+      "A desk-scale visualization prototype using an ESP32 and MPU6050 to stream roll and pitch readings to a Python VPython scene. The 3D rocket follows the sensor's absolute orientation after startup calibration; the project visualizes attitude and does not actuate a thrust-vector mechanism.",
+    technologies: ["ESP32", "MPU6050", "Python", "VPython"],
+    status: "Desk-scale prototype · Visualization",
+    visual: "tvc",
+  },
+  {
+    number: "04",
     name: "Trillo v1",
     category: "Music learning · Early version",
     image: "/assets/art/trillo-piano.svg",

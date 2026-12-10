@@ -15,6 +15,7 @@ import {
   Orbit,
   Play,
   Radio,
+  Rocket,
   ScanLine,
   Wrench,
   X,
@@ -76,7 +77,11 @@ function ProjectCard({ project }) {
   return (
     <article className={`project-card ${project.featured ? "project-card--featured" : ""}`}>
       <div className={`project-art project-art--${project.visual}`}>
-        <img className="project-art-image" src={project.image} alt={project.imageAlt} />
+        {project.image ? (
+          <img className="project-art-image" src={project.image} alt={project.imageAlt} />
+        ) : (
+          <Rocket className="project-art-icon" aria-hidden="true" />
+        )}
         <span className="project-number">{project.number} / {projects.length.toString().padStart(2, "0")}</span>
         <span className="project-category">{project.category}</span>
       </div>
