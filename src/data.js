@@ -50,6 +50,7 @@ export const projects = [
       "A Python-based desktop technical assistant project. Its documented scope includes a desktop interface, provider routing, memory, and browser, file, and desktop tools.",
     technologies: ["Python", "Desktop GUI", "AI tooling"],
     status: "Personal software project",
+    href: "https://github.com/vphamhung/D.E.N.N.I.S-project",
     visual: "dennis",
   },
   {
