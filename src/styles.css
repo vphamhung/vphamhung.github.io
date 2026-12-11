@@ -346,8 +346,7 @@ a.contact-link:hover { border-color: rgba(155, 220, 229, .47); background: rgba(
   .orbit-coordinate { right: 1%; }
   .scroll-cue { bottom: 15px; }
   .hero-index { bottom: 18px; }
-  .signal-strip { min-height: 51px; justify-content: flex-start; gap: 13px; overflow-x: auto; overflow-y: hidden; padding-inline: 20px; white-space: nowrap; font-size: 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .signal-strip::-webkit-scrollbar { display: none; }
+  .signal-strip { min-height: 51px; justify-content: center; gap: clamp(4px, 1.5vw, 7px); overflow: hidden; padding-inline: 8px; white-space: nowrap; font-size: clamp(5.5px, 1.7vw, 6.5px); letter-spacing: .1em; }
   .section-block { padding-top: 86px; }
   .section-heading { display: block; margin-bottom: 31px; }
   .section-heading h2 { margin-top: 12px; font-size: clamp(35px, 10vw, 47px); }
